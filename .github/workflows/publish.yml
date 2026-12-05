@@ -1,0 +1,69 @@
+name: Publish
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Published release to upload again, e.g. MoreGermanTextures/v1.0.0'
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  nexus:
+    name: Nexus Mods
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ inputs.tag || github.event.release.tag_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ env.TAG }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+
+      - name: Read release info
+        id: info
+        run: |
+          mod="${TAG%%/*}"
+          version="${TAG#*/v}"
+          if [ ! -f "$mod/nexus.json" ]; then
+            echo "::notice::$mod has no nexus.json, so it isn't uploaded to Nexus Mods"
+            exit 0
+          fi
+          for field in modId fileId; do
+            value="$(jq -r ".$field // empty" "$mod/nexus.json")"
+            test -n "$value" || { echo "::error::$mod/nexus.json has no $field"; exit 1; }
+            echo "$field=$value" >> "$GITHUB_OUTPUT"
+          done
+          gh release download "$TAG" --pattern "$mod-$version.zip" --dir _releases
+          echo "zip=_releases/$mod-$version.zip" >> "$GITHUB_OUTPUT"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "name=$(node --input-type=module -e "import { manifestOf } from './scripts/lib.mjs'; console.log(manifestOf('$mod').Name)")" >> "$GITHUB_OUTPUT"
+          {
+            echo 'changelog<<EOF'
+            gh release view "$TAG" --json body --jq .body | sed -e '/^#/d' -e 's/^[-*] //' -e '/^[[:space:]]*$/d'
+            echo EOF
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Upload to Nexus Mods
+        if: steps.info.outputs.fileId
+        uses: Nexus-Mods/upload-action@98532f7670c27cbecc78fae03fa3e278147827e2 # v1.0.0-beta.11
+        with:
+          api_key: ${{ secrets.NEXUSMODS_API_KEY }}
+          mod_id: ${{ steps.info.outputs.modId }}
+          file_id: ${{ steps.info.outputs.fileId }}
+          filename: ${{ steps.info.outputs.zip }}
+          display_name: ${{ steps.info.outputs.name }}
+          version: ${{ steps.info.outputs.version }}
+          changelog: ${{ steps.info.outputs.changelog }}
+          archive_existing_version: true
+          update_mod_version: true

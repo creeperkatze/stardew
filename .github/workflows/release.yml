@@ -64,3 +64,4 @@ jobs:
           body_path: notes.md
           tag_name: ${{ env.TAG }}
           fail_on_unmatched_files: true
+          draft: true
