@@ -1,45 +1,40 @@
 {
-	"version": "2.0.0",
-	"tasks": [
-		{
-			"label": "Run in game",
-			"type": "shell",
-			"command": "pnpm dev ${input:mod}",
-			"group": "test",
-			"problemMatcher": []
-		},
-		{
-			"label": "Check all",
-			"type": "shell",
-			"command": "pnpm check",
-			"group": "test",
-			"problemMatcher": []
-		},
-		{
-			"label": "Build all",
-			"type": "shell",
-			"command": "pnpm build",
-			"group": {
-				"kind": "build",
-				"isDefault": true
-			},
-			"problemMatcher": []
-		},
-		{
-			"label": "Export PNGs",
-			"type": "shell",
-			"command": "pnpm export ${input:mod}",
-			"group": "build",
-			"problemMatcher": []
-		}
-	],
-	"inputs": [
-		{
-			"id": "mod",
-			"type": "pickString",
-			"description": "Mod",
-			"options": ["MoreGermanTextures"],
-			"default": "MoreGermanTextures"
-		}
-	]
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run in game",
+            "type": "shell",
+            "command": "pnpm dev ${input:mod}",
+            "group": "test",
+            "problemMatcher": []
+        },
+        {
+            "label": "Check all",
+            "type": "shell",
+            "command": "pnpm check",
+            "group": "test",
+            "problemMatcher": []
+        },
+        {
+            "label": "Build all",
+            "type": "shell",
+            "command": "pnpm build",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+    ],
+    "inputs": [
+        {
+            "id": "mod",
+            "type": "pickString",
+            "description": "Mod",
+            "options": [
+                "MoreGermanTextures"
+            ],
+            "default": "MoreGermanTextures"
+        }
+    ]
 }
