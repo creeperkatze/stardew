@@ -1,0 +1,42 @@
+name: 🐛 Bug report
+description: Report a bug to help improve a mod
+labels: ['bug']
+body:
+  - type: dropdown
+    id: mod
+    attributes:
+      label: Which mod?
+      options:
+        - More German Textures
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Mod version
+      description: The exact version from the mod's manifest.json or SMAPI's console.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Describe the bug
+      description: A clear and concise description of what the bug is. Include screenshots if applicable.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+      description: Steps to reproduce the behavior.
+      placeholder: |
+        1. Load a save
+        2. Do '...'
+        3. See error
+    validations:
+      required: false
+  - type: textarea
+    attributes:
+      label: SMAPI log
+      description: Upload your SMAPI log to [smapi.io/log](https://smapi.io/log) and paste the link here.
+    validations:
+      required: false
