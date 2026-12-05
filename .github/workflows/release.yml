@@ -64,4 +64,11 @@ jobs:
           body_path: notes.md
           tag_name: ${{ env.TAG }}
           fail_on_unmatched_files: true
-          draft: true
+
+  publish:
+    name: Publish
+    needs: release
+    uses: ./.github/workflows/publish.yml
+    with:
+      tag: ${{ inputs.tag || github.ref_name }}
+    secrets: inherit
