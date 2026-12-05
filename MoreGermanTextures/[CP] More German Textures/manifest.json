@@ -1,0 +1,11 @@
+{
+    "Name": "More German Textures",
+    "Author": "Creeperkatze",
+    "Version": "1.0.0",
+    "Description": "Übersetzt einige Texturen, die in der Originalübersetzung des Spiels nicht vorhanden sind und verändert schon existierende.",
+    "UniqueID": "Creeperkatze.MoreGermanTextures",
+    "UpdateKeys": ["Nexus:????"],
+    "ContentPackFor": {
+        "UniqueID": "Pathoschild.ContentPatcher"
+    }
+}

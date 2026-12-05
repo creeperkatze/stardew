@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <Nullable>disable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <EnableUnsafeBinaryFormatterSerialization>true</EnableUnsafeBinaryFormatterSerialization>
+    <NoWarn>CS0618;SYSLIB0011;SYSLIB0050;SYSLIB0051</NoWarn>
+    <PaintDotNetDir Condition="'$(PaintDotNetDir)' == ''">C:\Program Files\paint.net</PaintDotNetDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(PaintDotNetDir)\PaintDotNet.Data.dll" Private="false" />
+    <Reference Include="$(PaintDotNetDir)\PaintDotNet.Core.dll" Private="false" />
+    <Reference Include="$(PaintDotNetDir)\PaintDotNet.Primitives.dll" Private="false" />
+    <Reference Include="$(PaintDotNetDir)\PaintDotNet.Base.dll" Private="false" />
+    <Reference Include="$(PaintDotNetDir)\PaintDotNet.ComponentModel.dll" Private="false" />
+    <Reference Include="$(PaintDotNetDir)\PaintDotNet.Fundamentals.dll" Private="false" />
+    <Reference Include="$(PaintDotNetDir)\System.Runtime.Serialization.Formatters.dll" Private="true" />
+  </ItemGroup>
+</Project>

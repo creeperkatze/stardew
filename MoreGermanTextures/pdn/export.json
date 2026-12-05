@@ -1,0 +1,12 @@
+{
+    "variants": {
+        "Default": "stardew",
+        "Earthy Recolour": "earthy",
+        "Vibrant Pastoral": "vibrant",
+        "Wittily Named": "wittily",
+        "Starblue Valley": "starblue"
+    },
+    "default": "Default",
+    "everyVariant": ["additional/", "improved/"],
+    "ignore": ["improved/Replace_TrainGraffitis"]
+}

@@ -1,0 +1,410 @@
+{
+    "Format": "2.0.1",
+    "ConfigSchema": {
+        "Activate": {
+            "AllowValues": "true, false",
+            "Default": "true"
+        },
+        "AdditionalTextures": {
+            "AllowValues": "true, false",
+            "Default": "true"
+        },
+        "ImprovedTextures": {
+            "AllowValues": "true, false",
+            "Default": "true"
+        },
+        "RecolourSupport": {
+            "AllowValues": "automatic, stardew, earthy, vibrant, wittily, starblue",
+            "Default": "automatic"
+        }
+    },
+    "DynamicTokens": [
+        {
+            "Name": "recolour",
+            "Value": "stardew",
+            "When": {
+                "RecolourSupport": "automatic, stardew"
+            }
+        },
+        {
+            "Name": "recolour",
+            "Value": "earthy",
+            "When": {
+                "HasMod": "DaisyNiko.EarthyRecolour",
+                "RecolourSupport": "automatic"
+            }
+        },
+        {
+            "Name": "recolour",
+            "Value": "vibrant",
+            "When": {
+                "HasMod": "grapeponta.VibrantPastoralRecolor",
+                "RecolourSupport": "automatic"
+            }
+        },
+        {
+            "Name": "recolour",
+            "Value": "wittily",
+            "When": {
+                "HasMod": "Acerbicon.Recolor",
+                "RecolourSupport": "automatic"
+            }
+        },
+        {
+            "Name": "recolour",
+            "Value": "starblue",
+            "When": {
+                "HasMod": "Lita.StarblueValley",
+                "RecolourSupport": "automatic"
+            }
+        },
+        {
+            "Name": "recolour",
+            "Value": "{{RecolourSupport}}",
+            "When": {
+                "RecolourSupport |contains=automatic": "false"
+            }
+        }
+    ],
+    "Changes": [
+        // Activate
+        {
+            "Action": "EditImage",
+            "Target": "Minigames/jojacorps",
+            "FromFile": "assets/{{recolour}}/jojacorps.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile:{{FromFile}}": true
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "Minigames/jojacorps",
+            "FromFile": "assets/stardew/jojacorps.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile: assets/{{recolour}}/jojacorps.de-DE.png": false
+            }
+        },
+
+
+        {
+            "Action": "EditImage",
+            "Target": "Maps/DesertTiles",
+            "FromFile": "assets/{{recolour}}/DesertTiles.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile:{{FromFile}}": true
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "Maps/DesertTiles",
+            "FromFile": "assets/stardew/DesertTiles.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile: assets/{{recolour}}/DesertTiles.de-DE.png": false
+            }
+        },
+
+
+        {
+            "Action": "EditImage",
+            "Target": "Maps/townInterior",
+            "FromFile": "assets/{{recolour}}/townInterior.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile:{{FromFile}}": true
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "Maps/townInterior",
+            "FromFile": "assets/stardew/townInterior.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile: assets/{{recolour}}/townInterior.de-DE.png": false
+            }
+        },
+
+
+        {
+            "Action": "EditImage",
+            "Target": "Maps/Festivals",
+            "FromFile": "assets/{{recolour}}/Festivals.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile:{{FromFile}}": true
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "Maps/Festivals",
+            "FromFile": "assets/stardew/Festivals.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile: assets/{{recolour}}/Festivals.de-DE.png": false
+            }
+        },
+
+
+        {
+            "Action": "EditImage",
+            "Target": "Maps/samshowtiles",
+            "FromFile": "assets/{{recolour}}/samshowtiles.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile:{{FromFile}}": true
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "Maps/samshowtiles",
+            "FromFile": "assets/stardew/samshowtiles.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile: assets/{{recolour}}/samshowtiles.de-DE.png": false
+            }
+        },
+
+
+        {
+            "Action": "EditImage",
+            "Target": "Maps/{{season}}_outdoorsTileSheet",
+            "FromFile": "assets/{{recolour}}/{{season}}_outdoorsTileSheet.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile:{{FromFile}}": true
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "Maps/{{season}}_outdoorsTileSheet",
+            "FromFile": "assets/stardew/{{season}}_outdoorsTileSheet.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile: assets/{{recolour}}/{{season}}_outdoorsTileSheet.de-DE.png": false
+            }
+        },
+
+
+        {
+            "Action": "EditImage",
+            "Target": "Maps/{{season}}_town",
+            "FromFile": "assets/{{recolour}}/{{season}}_town.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile:{{FromFile}}": true
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "Maps/{{season}}_town",
+            "FromFile": "assets/stardew/{{season}}_town.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile: assets/{{recolour}}/{{season}}_town.de-DE.png": false
+            }
+        },
+
+
+        {
+            "Action": "EditImage",
+            "Target": "Maps/{{season}}_beach",
+            "FromFile": "assets/{{recolour}}/{{season}}_beach.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile:{{FromFile}}": true
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "Maps/{{season}}_beach",
+            "FromFile": "assets/stardew/{{season}}_beach.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile: assets/{{recolour}}/{{season}}_beach.de-DE.png": false
+            }
+        },
+        // AdditionalTextures
+        {
+            "Action": "EditImage",
+            "Target": "LooseSprites/CraneGame_international",
+            "FromFile": "assets/{{recolour}}/additional/CraneGame.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "AdditionalTextures": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "Maps/MovieTheaterJoja_TileSheet_international",
+            "FromFile": "assets/{{recolour}}/additional/MovieTheaterJoja_TileSheet.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "AdditionalTextures": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "LooseSprites/Movies",
+            "FromFile": "assets/{{recolour}}/additional/Movies.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "AdditionalTextures": "true"
+            }
+        },
+        // ImprovedTextures
+        {
+            "Action": "EditImage",
+            "Target": "LooseSprites/Billboard",
+            "FromFile": "assets/{{recolour}}/improved/Billboard.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "ImprovedTextures": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "LooseSprites/ControllerMaps",
+            "FromFile": "assets/{{recolour}}/improved/ControllerMaps.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "ImprovedTextures": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "Maps/coopTiles",
+            "FromFile": "assets/{{recolour}}/improved/coopTiles.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "ImprovedTextures": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "LooseSprites/Cursors",
+            "FromFile": "assets/{{recolour}}/improved/Cursors.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "ImprovedTextures": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "LooseSprites/Cursors",
+            "FromFile": "assets/{{recolour}}/improved/Cursors_TrainGraffitis.de-DE.png",
+            "ToArea": { "X": 224, "Y": 576, "Width": 224, "Height": 160},
+            "PatchMode": "Replace",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "ImprovedTextures": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "LooseSprites/Cursors",
+            "FromFile": "assets/{{recolour}}/improved/Cursors_BundleComplete.de-DE.png",
+            "ToArea": { "X": 128, "Y": 1367, "Width": 110, "Height": 14},
+            "PatchMode": "Replace",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "ImprovedTextures": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "LooseSprites/Cursors",
+            "FromFile": "assets/{{recolour}}/improved/Cursors_PrairieKing.de-DE.png",
+            "ToArea": { "X": 129, "Y": 1744, "Width": 158, "Height": 66},
+            "PatchMode": "Replace",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "ImprovedTextures": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "Minigames/Intro",
+            "FromFile": "assets/{{recolour}}/improved/Intro.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "ImprovedTextures": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "LooseSprites/JojaCDForm",
+            "FromFile": "assets/{{recolour}}/improved/JojaCDForm.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "ImprovedTextures": "true"
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "LooseSprites/JunimoNote",
+            "FromFile": "assets/{{recolour}}/improved/JunimoNote.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "ImprovedTextures": "true"
+            }
+        }
+    ]
+}

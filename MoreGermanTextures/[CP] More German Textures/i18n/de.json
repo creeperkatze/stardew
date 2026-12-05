@@ -1,0 +1,16 @@
+{
+    "config.Activate.name": "Aktivieren",
+    "config.Activate.description": "Aktiviert dieses Content-Pack.",
+    "config.AdditionalTextures.name": "Zusätzliche Texturen",
+    "config.AdditionalTextures.description": "(Empfohlen) Aktiviert zusätzlich übersetzte Texturen, die im Hauptspiel nicht in andere Sprachen übersetzt wurden (darunter der Innenbereich des Joja-Kinos, das Kran-Spiel und die Filme).",
+    "config.ImprovedTextures.name": "Verbesserte Originaltexturen",
+    "config.ImprovedTextures.description": "Aktiviert verbesserte Versionen der bestehenden übersetzten Texturen, die näher am englischen Original sind. Deaktivieren, um nur die zusätzlichen Texturen zu nutzen.",
+    "config.RecolourSupport.name": "Recolour-Unterstützung",
+    "config.RecolourSupport.description": "Ändert die Texturen, um verschiedene Recolour-Mods zu unterstützen.",
+    "config.RecolourSupport.values.automatic": "Automatische Erkennung",
+    "config.RecolourSupport.values.stardew": "Standard Stardew Valley",
+    "config.RecolourSupport.values.earthy": "Earthy Recolour",
+    "config.RecolourSupport.values.vibrant": "Vibrant Pastoral",
+    "config.RecolourSupport.values.wittily": "Wittily Named",
+    "config.RecolourSupport.values.starblue": "Starblue Valley"
+}

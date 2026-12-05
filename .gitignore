@@ -21,3 +21,13 @@ _ReSharper*/
 
 # JetBrains Rider
 .idea/
+
+# Vanilly Tilesheets
+*paths.png*
+*spring_outdoorsTileSheet.png*
+*spring_outdoorsTileSheet2.png*
+*spring_monsterGraveTiles.png*
+*spring_Shadows.png*
+
+# Node
+node_modules/
