@@ -2,17 +2,17 @@
 
 All my Stardew Valley mods in one place.
 
-![GitHub Branch Check Runs](https://img.shields.io/github/check-runs/creeperkatze/stardew/main)
-![GitHub Issues](https://img.shields.io/github/issues/creeperkatze/stardew)
-![GitHub Pull Requests](https://img.shields.io/github/issues-pr/creeperkatze/stardew)
-![GitHub Repo stars](https://img.shields.io/github/stars/creeperkatze/stardew?style=flat)
+![GitHub Branch Check Runs](https://img.shields.io/github/check-runs/creeperkatze/stardew-mods/main)
+![GitHub Issues](https://img.shields.io/github/issues/creeperkatze/stardew-mods)
+![GitHub Pull Requests](https://img.shields.io/github/issues-pr/creeperkatze/stardew-mods)
+![GitHub Repo stars](https://img.shields.io/github/stars/creeperkatze/stardew-mods?style=flat)
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/creeperkatze)
 
 ## 🔗 Quick links
 
-- 🐛 [Report a bug](https://github.com/creeperkatze/stardew/issues/new?template=1-bug_report.yml)
-- 💡 [Suggest a feature](https://github.com/creeperkatze/stardew/issues/new?template=2-feature_request.yml)
+- 🐛 [Report a bug](https://github.com/creeperkatze/stardew-mods/issues/new?template=1-bug_report.yml)
+- 💡 [Suggest a feature](https://github.com/creeperkatze/stardew-mods/issues/new?template=2-feature_request.yml)
 - 💬 [Ask for help on Discord](https://discord.gg/Qds5QMrnDv)
 
 ## 📦 Mods
