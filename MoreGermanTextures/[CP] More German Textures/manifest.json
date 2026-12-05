@@ -1,7 +1,7 @@
 {
     "Name": "More German Textures",
     "Author": "Creeperkatze",
-    "Version": "1.0.0",
+    "Version": "1.0.1",
     "Description": "Translates textures the game's German translation leaves out and improves existing translated ones.",
     "UniqueID": "Creeperkatze.MoreGermanTextures",
     "UpdateKeys": ["Nexus:56488"],
