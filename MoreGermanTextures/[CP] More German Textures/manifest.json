@@ -4,7 +4,7 @@
     "Version": "1.0.0",
     "Description": "Translates textures the game's German translation leaves out and improves existing translated ones.",
     "UniqueID": "Creeperkatze.MoreGermanTextures",
-    "UpdateKeys": ["Nexus:????"],
+    "UpdateKeys": ["Nexus:56488"],
     "ContentPackFor": {
         "UniqueID": "Pathoschild.ContentPatcher"
     }
