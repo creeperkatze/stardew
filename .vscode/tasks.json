@@ -32,7 +32,9 @@
             "type": "pickString",
             "description": "Mod",
             "options": [
-                "MoreGermanTextures"
+                "MoreGermanTextures",
+                "GermanRSVTextures",
+                "GermanSVETextures"
             ],
             "default": "MoreGermanTextures"
         }

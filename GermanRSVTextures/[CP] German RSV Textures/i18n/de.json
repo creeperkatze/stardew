@@ -1,0 +1,12 @@
+{
+    "config.Activate.name": "Aktivieren",
+    "config.Activate.description": "Aktiviert dieses Content-Pack.",
+    "config.RecolourSupport.name": "Recolour-Unterstützung",
+    "config.RecolourSupport.description": "Ändert die Texturen, um verschiedene Recolour-Mods zu unterstützen.",
+    "config.RecolourSupport.values.automatic": "Automatisch",
+    "config.RecolourSupport.values.stardew": "Stardew Valley",
+    "config.RecolourSupport.values.earthy": "Earthy Recolour",
+    "config.RecolourSupport.values.vibrant": "Vibrant Pastoral",
+    "config.RecolourSupport.values.wittily": "Wittily Named",
+    "config.RecolourSupport.values.starblue": "Starblue Valley"
+}

@@ -8,6 +8,8 @@ body:
       label: Which mod?
       options:
         - More German Textures
+        - German RSV Textures
+        - German SVE Textures
     validations:
       required: true
   - type: textarea

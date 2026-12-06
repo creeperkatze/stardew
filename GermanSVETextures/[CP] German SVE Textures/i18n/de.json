@@ -1,0 +1,14 @@
+{
+    "config.Activate.name": "Aktivieren",
+    "config.Activate.description": "Aktiviert dieses Content-Pack.",
+    "config.OptionalTranslations.name": "Optionale Übersetzungen",
+    "config.OptionalTranslations.description": "Übersetzt auch Schilder, die in der realen Welt Englisch bleiben könnten, wie die Imbissstände im Food Court von Zuzu City.",
+    "config.RecolourSupport.name": "Recolour-Unterstützung",
+    "config.RecolourSupport.description": "Ändert die Texturen, um verschiedene Recolour-Mods zu unterstützen.",
+    "config.RecolourSupport.values.automatic": "Automatisch",
+    "config.RecolourSupport.values.stardew": "Stardew Valley",
+    "config.RecolourSupport.values.earthy": "Earthy Recolour",
+    "config.RecolourSupport.values.vibrant": "Vibrant Pastoral",
+    "config.RecolourSupport.values.wittily": "Wittily Named",
+    "config.RecolourSupport.values.starblue": "Starblue Valley"
+}

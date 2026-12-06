@@ -1,0 +1,134 @@
+{
+    "Format": "2.0.1",
+    "ConfigSchema": {
+        "Activate": {
+            "AllowValues": "true, false",
+            "Default": "true"
+        },
+        "RecolourSupport": {
+            "AllowValues": "automatic, stardew, earthy, vibrant, wittily, starblue",
+            "Default": "automatic"
+        }
+    },
+    "DynamicTokens": [
+        {
+            "Name": "recolour",
+            "Value": "stardew",
+            "When": {
+                "RecolourSupport": "automatic, stardew"
+            }
+        },
+        {
+            "Name": "recolour",
+            "Value": "earthy",
+            "When": {
+                "HasMod": "DaisyNiko.EarthyRecolour",
+                "RecolourSupport": "automatic"
+            }
+        },
+        {
+            "Name": "recolour",
+            "Value": "vibrant",
+            "When": {
+                "HasMod": "grapeponta.VibrantPastoralRecolor",
+                "RecolourSupport": "automatic"
+            }
+        },
+        {
+            "Name": "recolour",
+            "Value": "wittily",
+            "When": {
+                "HasMod": "Acerbicon.Recolor",
+                "RecolourSupport": "automatic"
+            }
+        },
+        {
+            "Name": "recolour",
+            "Value": "starblue",
+            "When": {
+                "HasMod": "Lita.StarblueValley",
+                "RecolourSupport": "automatic"
+            }
+        },
+        {
+            "Name": "recolour",
+            "Value": "{{RecolourSupport}}",
+            "When": {
+                "RecolourSupport |contains=automatic": "false"
+            }
+        }
+    ],
+    "Changes": [
+        // Activate
+        {
+            "Action": "EditImage",
+            "Target": "Maps/spring_zridgesidebuildings",
+            "FromFile": "assets/{{recolour}}/spring_zridgesidebuildings.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile:{{FromFile}}": true
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "Maps/spring_zridgesidebuildings",
+            "FromFile": "assets/stardew/spring_zridgesidebuildings.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile: assets/{{recolour}}/spring_zridgesidebuildings.de-DE.png": false
+            }
+        },
+
+
+        {
+            "Action": "EditImage",
+            "Target": "Maps/sproomsts",
+            "FromFile": "assets/{{recolour}}/sproomsts.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile:{{FromFile}}": true
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "Maps/sproomsts",
+            "FromFile": "assets/stardew/sproomsts.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile: assets/{{recolour}}/sproomsts.de-DE.png": false
+            }
+        },
+
+
+        {
+            "Action": "EditImage",
+            "Target": "Maps/zrsv3brosInterior",
+            "FromFile": "assets/{{recolour}}/zrsv3brosInterior.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile:{{FromFile}}": true
+            }
+        },
+        {
+            "Action": "EditImage",
+            "Target": "Maps/zrsv3brosInterior",
+            "FromFile": "assets/stardew/zrsv3brosInterior.de-DE.png",
+            "PatchMode": "Overlay",
+            "Priority": "Late",
+            "When": {
+                "Activate": "true",
+                "HasFile: assets/{{recolour}}/zrsv3brosInterior.de-DE.png": false
+            }
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "variants": {
+        "Default": "stardew",
+        "Earthy Recolour": "earthy",
+        "Vibrant Pastoral": "vibrant",
+        "Wittily Named": "wittily",
+        "Starblue Valley": "starblue"
+    },
+    "default": "Default",
+    "ignore": [
+        // Not translated yet.
+        "ClaireMovieScenes.de-DE",
+        "Galdora_Interface.de-DE",
+        "JojaPetStore.de-DE",
+        "fall_z_extras.de-DE",
+        "summer_z_extras.de-DE",
+        "winter_z_extras.de-DE",
+        // Translated, but SVE's asset names for them aren't known yet.
+        "SecretNotesImages.de-DE",
+        "ZuzuCity.de-DE"
+    ]
+}
