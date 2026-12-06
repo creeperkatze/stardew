@@ -24,19 +24,15 @@
                 "isDefault": true
             },
             "problemMatcher": []
-        },
+        }
     ],
     "inputs": [
         {
             "id": "mod",
             "type": "pickString",
             "description": "Mod",
-            "options": [
-                "MoreGermanTextures",
-                "GermanRSVTextures",
-                "GermanSVETextures"
-            ],
-            "default": "MoreGermanTextures"
+            "options": ["more-german-textures", "german-rsv-textures", "german-sve-textures"],
+            "default": "more-german-textures"
         }
     ]
 }

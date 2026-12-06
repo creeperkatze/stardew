@@ -87,7 +87,6 @@
             }
         },
 
-
         {
             "Action": "EditImage",
             "Target": "Maps/ZuzuCityStreet_Tilesheet",
@@ -111,7 +110,6 @@
             }
         },
 
-
         {
             "Action": "EditImage",
             "Target": "Maps/ZCCC_VendorFloor_Tilesheet",
@@ -134,7 +132,6 @@
                 "HasFile: assets/{{recolour}}/ZCCC_VendorFloor_Tilesheet.de-DE.png": false
             }
         },
-
 
         {
             "Action": "EditImage",

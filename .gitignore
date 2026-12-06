@@ -3,7 +3,7 @@
 [Rr]elease/
 [Bb]in/
 [Oo]bj/
-_releases/
+dist/
 
 # Visual Studio cache/options
 .vs/

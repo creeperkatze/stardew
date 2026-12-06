@@ -17,20 +17,20 @@ All my Stardew Valley mods in one place.
 
 ## 📦 Mods
 
-| Mod                                         | Description                                                                                         | Download                                                                                                            | Requires                                                                                                                                           |
-| ------------------------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [More German Textures](MoreGermanTextures/) | Translates textures the game's German translation leaves out and improves existing translated ones. | [![Nexus Mods](https://img.shields.io/badge/Nexus_Mods-d98f40)](https://www.nexusmods.com/stardewvalley/mods/56488) | [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915)                                                                               |
-| [German RSV Textures](GermanRSVTextures/)   | Translates Ridgeside Village's textures into German.                                                | Not released yet                                                                                                    | [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915), [Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)       |
-| [German SVE Textures](GermanSVETextures/)   | Translates Stardew Valley Expanded's textures into German.                                          | Not released yet                                                                                                    | [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915), [Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753) |
+| Mod                                           | Description                                                                                         | Download                                                                                                            | Requires                                                                                                                                           |
+| --------------------------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [More German Textures](more-german-textures/) | Translates textures the game's German translation leaves out and improves existing translated ones. | [![Nexus Mods](https://img.shields.io/badge/Nexus_Mods-d98f40)](https://www.nexusmods.com/stardewvalley/mods/56488) | [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915)                                                                               |
+| [German RSV Textures](german-rsv-textures/)   | Translates Ridgeside Village's textures into German.                                                | Not released yet                                                                                                    | [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915), [Ridgeside Village](https://www.nexusmods.com/stardewvalley/mods/7286)       |
+| [German SVE Textures](german-sve-textures/)   | Translates Stardew Valley Expanded's textures into German.                                          | Not released yet                                                                                                    | [Content Patcher](https://www.nexusmods.com/stardewvalley/mods/1915), [Stardew Valley Expanded](https://www.nexusmods.com/stardewvalley/mods/3753) |
 
 ## 🛠️ Development
 
-The scripts need Node.js 22.2 or newer and have no dependencies. Without a mod name they run for every Content Patcher mod.
+Run `pnpm install` first. The scripts need Node.js 22.2 or newer. Without a mod name they run for every mod.
 
 | Command                                    | What it does                                                  |
 | ------------------------------------------ | ------------------------------------------------------------- |
 | `pnpm check [mod]`                         | Validate manifest.json, content.json and i18n                 |
-| `pnpm build [mod]`                         | Zip a mod into `_releases/`                                   |
+| `pnpm build [mod]`                         | Zip a mod into `dist/`                                        |
 | `pnpm dev [mod]`                           | Link a mod into the game's Mods folder and start SMAPI        |
 | `pnpm export [mod]`                        | Export the pack's PNGs from the Paint.NET documents in `pdn/` |
 | `pnpm release <patch\|minor\|major> <mod>` | Release a mod from `## [Unreleased]` in its changelog         |

@@ -91,7 +91,6 @@
             }
         },
 
-
         {
             "Action": "EditImage",
             "Target": "Maps/DesertTiles",
@@ -114,7 +113,6 @@
                 "HasFile: assets/{{recolour}}/DesertTiles.de-DE.png": false
             }
         },
-
 
         {
             "Action": "EditImage",
@@ -139,7 +137,6 @@
             }
         },
 
-
         {
             "Action": "EditImage",
             "Target": "Maps/Festivals",
@@ -162,7 +159,6 @@
                 "HasFile: assets/{{recolour}}/Festivals.de-DE.png": false
             }
         },
-
 
         {
             "Action": "EditImage",
@@ -187,7 +183,6 @@
             }
         },
 
-
         {
             "Action": "EditImage",
             "Target": "Maps/{{season}}_outdoorsTileSheet",
@@ -211,7 +206,6 @@
             }
         },
 
-
         {
             "Action": "EditImage",
             "Target": "Maps/{{season}}_town",
@@ -234,7 +228,6 @@
                 "HasFile: assets/{{recolour}}/{{season}}_town.de-DE.png": false
             }
         },
-
 
         {
             "Action": "EditImage",
@@ -341,7 +334,7 @@
             "Action": "EditImage",
             "Target": "LooseSprites/Cursors",
             "FromFile": "assets/{{recolour}}/improved/Cursors_TrainGraffitis.de-DE.png",
-            "ToArea": { "X": 224, "Y": 576, "Width": 224, "Height": 160},
+            "ToArea": { "X": 224, "Y": 576, "Width": 224, "Height": 160 },
             "PatchMode": "Replace",
             "Priority": "Late",
             "When": {
@@ -353,7 +346,7 @@
             "Action": "EditImage",
             "Target": "LooseSprites/Cursors",
             "FromFile": "assets/{{recolour}}/improved/Cursors_BundleComplete.de-DE.png",
-            "ToArea": { "X": 128, "Y": 1367, "Width": 110, "Height": 14},
+            "ToArea": { "X": 128, "Y": 1367, "Width": 110, "Height": 14 },
             "PatchMode": "Replace",
             "Priority": "Late",
             "When": {
@@ -365,7 +358,7 @@
             "Action": "EditImage",
             "Target": "LooseSprites/Cursors",
             "FromFile": "assets/{{recolour}}/improved/Cursors_PrairieKing.de-DE.png",
-            "ToArea": { "X": 129, "Y": 1744, "Width": 158, "Height": 66},
+            "ToArea": { "X": 129, "Y": 1744, "Width": 158, "Height": 66 },
             "PatchMode": "Replace",
             "Priority": "Late",
             "When": {

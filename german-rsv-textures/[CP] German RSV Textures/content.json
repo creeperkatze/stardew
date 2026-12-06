@@ -83,7 +83,6 @@
             }
         },
 
-
         {
             "Action": "EditImage",
             "Target": "Maps/sproomsts",
@@ -106,7 +105,6 @@
                 "HasFile: assets/{{recolour}}/sproomsts.de-DE.png": false
             }
         },
-
 
         {
             "Action": "EditImage",

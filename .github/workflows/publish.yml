@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: 'Tag to publish, e.g. MoreGermanTextures/v1.0.0'
+        description: 'Tag to publish, e.g. more-german-textures/v1.0.0'
         required: true
 
 permissions:
@@ -28,11 +28,6 @@ jobs:
         with:
           ref: ${{ env.TAG }}
 
-      - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
-        with:
-          node-version: 24
-
       - name: Read release info
         id: info
         run: |
@@ -47,10 +42,11 @@ jobs:
             test -n "$value" || { echo "::error::$mod/nexus.json has no $field"; exit 1; }
             echo "$field=$value" >> "$GITHUB_OUTPUT"
           done
-          gh release download "$TAG" --pattern "$mod-$version.zip" --dir _releases
-          echo "zip=_releases/$mod-$version.zip" >> "$GITHUB_OUTPUT"
+          gh release download "$TAG" --pattern "$mod-$version.zip" --dir dist
+          echo "zip=dist/$mod-$version.zip" >> "$GITHUB_OUTPUT"
           echo "version=$version" >> "$GITHUB_OUTPUT"
-          echo "name=$(node --input-type=module -e "import { manifestOf } from './scripts/lib.mjs'; console.log(manifestOf('$mod').Name)")" >> "$GITHUB_OUTPUT"
+          set -- "$mod"/*/manifest.json
+          echo "name=$(jq -r .Name "$1")" >> "$GITHUB_OUTPUT"
           {
             echo 'changelog<<EOF'
             gh release view "$TAG" --json body --jq .body | sed -e '/^#/d' -e 's/^[-*] //' -e '/^[[:space:]]*$/d'

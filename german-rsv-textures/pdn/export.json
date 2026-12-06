@@ -8,5 +8,10 @@
     },
     "default": "Default",
     // Not translated yet.
-    "ignore": ["fall_zridgesidebuildings.de-DE", "summer_zridgesidebuildings.de-DE", "winter_zridgesidebuildings.de-DE", "RSVQuestBoard_en.de-DE"]
+    "ignore": [
+        "fall_zridgesidebuildings.de-DE",
+        "summer_zridgesidebuildings.de-DE",
+        "winter_zridgesidebuildings.de-DE",
+        "RSVQuestBoard_en.de-DE"
+    ]
 }
