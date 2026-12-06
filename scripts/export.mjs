@@ -11,9 +11,9 @@ if (!mods.length) fail('No mod with pdn/export.json');
 for (const mod of mods) {
 	const pdnDir = join(root, mod, 'pdn');
 	const config = readJson(join(pdnDir, 'export.json'));
-	const dump = mkdtempSync(join(tmpdir(), 'pdn-dump-'));
+	const dump = mkdtempSync(join(tmpdir(), 'pdn-'));
 	try {
-		execFileSync('dotnet', ['run', '--project', join(root, 'tools', 'pdn-dump'), '-c', 'Release', '--', pdnDir, dump], { stdio: ['ignore', 'ignore', 'inherit'] });
+		execFileSync('dotnet', ['run', '--project', join(root, 'tools', 'pdn'), '-c', 'Release', '--', 'dump', pdnDir, dump], { stdio: ['ignore', 'ignore', 'inherit'] });
 		let written = 0;
 		let unchanged = 0;
 		let removed = 0;
